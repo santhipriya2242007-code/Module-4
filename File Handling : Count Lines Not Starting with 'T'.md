@@ -24,7 +24,7 @@ print("Number of lines not starting with T:", count)
 ```
 
 ## Output
-<img width="181" height="140" alt="image" src="https://github.com/user-attachments/assets/93a38dd4-55d2-4347-9c54-24b310d70bdb" />
+<img width="181" height="140" alt="image" src="https://github.com/user-attachments/assets/93a38dd4-55d2-4347-9c54-24b310d70bdb" /></b>
 <img width="395" height="27" alt="image" src="https://github.com/user-attachments/assets/83b18b85-3da8-4035-b3bd-48ad8b500d9f" />
 
 
